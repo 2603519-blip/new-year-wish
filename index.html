@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Falak ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <header>
+        <h3>H <span>♡</span> F</h3>
+        <button id="musicBtn">♫ Play Music</button>
+    </header>
+
+    <main>
+
+        <!-- SCREEN 1 -->
+        <section class="screen active" id="screen1">
+
+            <div class="heart">♥</div>
+
+            <p class="script">A little surprise for someone special</p>
+
+            <h1>My Dearest <span>Falak</span></h1>
+
+            <p class="description">
+                Before the year begins, I have something
+                special to tell you.
+            </p>
+
+            <button onclick="nextScreen(2)">
+                Open Your Surprise ❤️
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 2 -->
+        <section class="screen" id="screen2">
+
+            <p class="gold">A NEW YEAR, A NEW CHAPTER</p>
+
+            <h1>Another year with you ❤️</h1>
+
+            <p class="description">
+                My favourite part of every year is having you in my life.
+            </p>
+
+            <div class="countdown">
+                <div>
+                    <h2 id="days">00</h2>
+                    <p>Days</p>
+                </div>
+
+                <div>
+                    <h2 id="hours">00</h2>
+                    <p>Hours</p>
+                </div>
+
+                <div>
+                    <h2 id="minutes">00</h2>
+                    <p>Minutes</p>
+                </div>
+
+                <div>
+                    <h2 id="seconds">00</h2>
+                    <p>Seconds</p>
+                </div>
+            </div>
+
+            <button onclick="nextScreen(3)">
+                Continue My Love →
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 3 -->
+        <section class="screen" id="screen3">
+
+            <p class="gold">OUR BEAUTIFUL MEMORIES</p>
+
+            <h1>My Favourite Person ❤️</h1>
+
+            <p class="description">
+                Every moment with you is worth remembering.
+            </p>
+
+          
+<div class="gallery">
+    <img src="./photo1.jpeg" alt="Our memory 1">
+
+    <img src="./photo2.jpeg" alt="Our memory 2">
+
+    <img src="./photo3.jpeg" alt="Our memory 3">
+</div>
+
+
+            <button onclick="nextScreen(4)">
+                I Have A Gift For You 🎁
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 4 -->
+        <section class="screen" id="screen4">
+
+            <p class="gold">A LITTLE GIFT FROM MY HEART</p>
+
+            <h1>Open Your Gift 🎁</h1>
+
+            <div class="gift" id="gift" onclick="openGift()">
+                🎁
+            </div>
+
+            <p id="giftMessage">
+                Tap the gift to see your surprise.
+            </p>
+
+            <button id="letterButton" class="hidden"
+                onclick="nextScreen(5)">
+                Read My Letter ❤️
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 5 -->
+        <section class="screen" id="screen5">
+
+            <p class="gold">WORDS FROM MY HEART</p>
+
+            <h1>Dear Falak ❤️</h1>
+
+            <div class="letter">
+
+                <p>
+                    My dearest Falak,
+                </p>
+
+                <p>
+                    As another year comes to an end, I just want
+                    you to know how special you are to me.
+                    You make my life brighter in ways words
+                    can never completely explain.
+                </p>
+
+                <p>
+                    Your smile is my favourite sight, your
+                    happiness means everything to me, and
+                    every moment with you becomes a memory
+                    I want to keep forever.
+                </p>
+
+                <p>
+                    I cannot promise that every day will be
+                    perfect, but I promise to keep loving you,
+                    respecting you, supporting you and choosing
+                    you through every season of life.
+                </p>
+
+                <p>
+                    May this New Year bring you happiness,
+                    success, peace and everything your heart
+                    wishes for.
+                </p>
+
+                <p class="signature">
+                    Forever yours,<br>
+                    Hadeed ❤️
+                </p>
+
+            </div>
+
+            <button onclick="nextScreen(6)">
+                One Last Surprise ✨
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 6 -->
+        <section class="screen" id="screen6">
+
+            <p class="gold">WELCOME TO 2027</p>
+
+            <div class="heart">♥</div>
+
+            <h1>Happy New Year</h1>
+
+            <h1 class="falak">My Falak ❤️</h1>
+
+            <p class="description">
+                New year, new memories, new dreams...
+
+                But the same person I want beside me.
+            </p>
+
+            <h2 class="script">Forever yours, Hadeed.</h2>
+
+            <button onclick="nextScreen(1)">
+                Experience Again ↻
+            </button>
+
+        </section>
+
+    </main>
+
+   <audio id="music" src="music.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
